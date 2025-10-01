@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joligaya — Phishing Awareness Demo</title>
+  <style>
+    body{font-family: Arial, sans-serif; background:#f7f7f7; margin:0; padding:24px; display:flex; align-items:center; justify-content:center; min-height:100vh;}
+    .card{background:#fff; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.08); padding:20px; max-width:420px; text-align:center;}
+    img{max-width:100%; height:auto; border-radius:8px;}
+    .note{text-align:left; margin-top:12px; font-size:13px; color:#333;}
+    .danger{color:#b71c1c; font-weight:700;}
+    .fb-btn{margin-top:14px; display:inline-block; padding:10px 16px; border-radius:6px; background:#1877f2; color:white; text-decoration:none; cursor:pointer; border:none; font-weight:600;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="joligaya_image.jpeg" alt="Joligaya demo image" />
+    <div>
+      <button class="fb-btn" onclick="showWarning()">Log in with Facebook</button>
+    </div>
+    <div class="note">
+      <p><strong>Demo purpose:</strong> This page is a <span class="danger">safe demonstration</span> to teach about phishing. Clicking the button will show a warning instead of collecting any credentials.</p>
+      <p>Tips to spot phishing: check the URL, look for HTTPS + padlock, verify sender, never enter credentials on unfamiliar pages.</p>
+    </div>
+  </div>
+  <script>
+    function showWarning(){ 
+      alert("Warning: This is a demo phishing-awareness page. Do NOT enter credentials on suspicious sites. Always verify the URL and the site's authenticity.");
+      // Optional safe redirect to about:blank so nothing else happens
+      window.location.href = "about:blank";
+    }
+  </script>
+</body>
+</html>
